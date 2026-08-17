@@ -1,0 +1,11 @@
+faq_id,question,answer,category
+FAQ001,What should the agent investigate first?,"Identify the affected service, symptoms, approximate start time, and recent changes, then retrieve relevant runbooks and historical failures.",investigation
+FAQ002,What is database connection pool exhaustion?,"A condition where an application consumes most or all available database connections, causing requests to wait or fail.",database
+FAQ003,What are common causes of HTTP 500 errors?,"Application exceptions, dependency failures, database problems, configuration changes, resource exhaustion, and faulty deployments.",api
+FAQ004,When should a deployment be considered suspicious?,"When the incident begins shortly after the deployment and the deployment changed code, configuration, dependencies, or infrastructure related to the failing service.",deployment
+FAQ005,When should the agent recommend rollback?,When evidence strongly links a recent deployment to the incident and the runbook permits rollback as a safe remediation.,remediation
+FAQ006,What evidence should support a diagnosis?,"Historical incidents, runbook guidance, deployment timing, service metrics, logs, and dependency relationships.",agent
+FAQ007,How should confidence be calculated?,Use a simple heuristic based on the number and strength of independent evidence signals; label it as an estimate rather than a calibrated probability.,agent
+FAQ008,What if there is no similar historical failure?,"Fall back to runbooks, architecture relationships, recent changes, and current metrics rather than inventing a historical match.",agent
+FAQ009,What should happen when evidence conflicts?,"Present the competing hypotheses, explain the evidence for each, and recommend the safest next diagnostic step.",agent
+FAQ010,What should the agent never do?,It should not claim certainty without evidence or execute destructive remediation automatically in the portfolio version.,safety
